@@ -1,2 +1,1 @@
-# monkey-game
-Játék a régi fanoknak
+https://neved.github.io/monkey-game
